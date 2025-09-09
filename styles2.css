@@ -1,0 +1,24 @@
+header{
+    background-color: black;
+    color:rgb(229, 244, 244);
+    text-align: center;
+    padding: 2rem;
+    height: 100px;
+}
+img{
+    float:left;
+    width: 100px;
+}
+main{
+    background-color: rgb(221, 221, 221);
+    margin: 0px;
+    margin-top: 0%;
+    margin-bottom: auto;
+}
+footer{
+    background-color: black;
+    text-align: center;
+    color: beige;
+    padding: 0%;
+    margin-top: auto;
+}
